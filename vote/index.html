@@ -19,13 +19,17 @@
     #oui { background: #20b26b; color: white; }
     #non { background: #ef5360; color: white; }
     .counts { display: flex; justify-content: center; gap: 1rem; margin-top: 1.7rem; }
-    .count { flex: 1; max-width: 150px; padding: 1rem .5rem; border-radius: 14px; background: #f5f5f8; }
+    .count { flex: 1; max-width: 150px; padding: 1rem .5rem; border-radius: 14px; background: var(--page); }
     .number { display: block; font-size: 2rem; font-weight: 800; }
     .label { font-weight: 700; }
-    #status { min-height: 1.5rem; margin: 1.2rem 0 0; font-size: .92rem; color: #666; }
+    #status { min-height: 1.5rem; margin: 1.2rem 0 0; font-size: .92rem; color: var(--muted); }
   </style>
+  <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body>
+  <nav class="site-nav" aria-label="Navigation principale">
+    <a class="home-link" href="/">← Accueil</a>
+  </nav>
   <main>
     <h1>Est-ce que Malcolm est sexy ? </h1>
     <div class="buttons">
